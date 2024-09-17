@@ -19,5 +19,8 @@ The ability to have editor/user add:
 
 Based on following demo: [Advanced Flexbox Controls](https://ct-457.netlify.app/demo.html)
 
+This is the home page clone
+
+
 
 
