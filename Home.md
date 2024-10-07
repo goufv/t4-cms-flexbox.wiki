@@ -19,7 +19,12 @@ The ability to have editor/user add:
 
 Based on following demo: [Advanced Flexbox Controls](https://ct-457.netlify.app/demo.html)
 
-This is the home page clone
+# How to get started
+
+1. Set up <a href="Flex-Container.md">Flex Container</a>
+2. Set up <a href="Flex-item.md">Flex Item</a>
+
+
 
 
 
