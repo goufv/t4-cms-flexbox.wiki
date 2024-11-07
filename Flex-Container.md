@@ -1,68 +1,69 @@
 # Flex Container
 
-A flex container is a container that can be used to arrange its child elements in a row or a column.
+A flex container is any HTML element with `display: flex` applied to it. Any direct children inside this container become flex items that can automatically arrange themselves in rows or columns.
+<img src="flex-container.svg">
+Flex items can grow or shrink to fill available space, making layouts responsive without complex calculations, and they can be aligned individually or as a group along both the main and cross axes.
 
-A flexbox container is required
 
-# How to set up
+## Benefits 
+The key benefits of using flexbox include
+- easy vertical and horizontal centering of content, 
+- the ability to reorder elements without changing HTML structure, 
+- and automatic space distribution between items. 
 
-## Enable content types on section
 
-<img src="enable-section.png">
+# How to set up (quick steps)
+
+1. Enable Flex content types on section
+2. Add Flex Container Open & Close to section
+3. Add Flex Items within container
+
+## Enable 'Flex' on section
+
+Enable 'Flex' content types on section
+
+<img src="images/flex-container.png">
+
 
 ## Add Flex Container to Content
 
-<img src="new-container.png">
+Within the section, add a 'Flex Container Open' and 'Flex Container Close' and a few 'Flex Items'
 
-## Add Flex Container Close
+The structure should look like this to start:
 
-Close the container with a 'Flex Container Close' content type.
+<img src="images/flex-structure.png">
 
-<img src="container-close.png"> 
 
-## Add Flex Item
-
-Add a new flex item and when done, move to 'within' the container.
-
-<img src="flex-item-move.gif">
 
 
 # Container Controls
 
-What are all these container options?
+To get information about what each control does, hover over the name to get more information
 
-<img src="flex-container-options.png">
+<img src="images/flex-info.png">
 
 
-| Property Name | Type | Mandatory | Description |
-|---------------|------|-----------|-------------|
-| ct_justifyContent | Reference List | Yes | Defines how flex items are aligned along the main axis of the container |
-| ct_alignItems | Reference List | Yes | Specifies how flex items are aligned along the cross axis of the container |
-| ct_flexDirection | Reference List | Yes | Establishes the main axis, determining the direction flex items are placed in the container |
-| ct_flexWrap | Reference List | Yes | Controls whether flex items are forced onto a single line or can wrap onto multiple lines |
-| ct_alignContent | Reference List | No | Aligns a flex container's lines within when there is extra space in the cross-axis |
-| ct_gap | Range | No | Sets the gap between flex items in both row and column directions simultaneously |
-| ct_rowGap | Range | No | Specifies the size of the gap between rows in the flex container |
-| ct_columnGap | Range | No | Defines the size of the gap between columns in the flex container |
-| ct_padding | Range | No | Sets the padding area on all four sides of the flex container |
-| ct_borderWidth | Range | No | Determines the width of the border around the flex container |
-| ct_borderColor | Color Picker | No | Specifies the color of the border around the flex container |
-| ct_backgroundColor | Color Picker | No | Sets the background color of the flex container |
-| ct_width | Range | Yes | Defines the width of the flex container, crucial for determining the layout space |
-| ct_height | Range | Yes | Sets the height of the flex container, important for vertical space allocation |
-| ct_css | Text | No | Custom CSS for the container |
+# Flex Container Guides
 
-### Reference List
+Use the following web pages to experiment with various controls
 
-(*) Selected
+- [Container Controls](https://ct-457.netlify.app/demo.html)
+- [CSS Flex](https://angrytools.com/css-flex/)
 
-| Property Name | Options | t4 List Name | ID
-|---------------|---------|---|---|
-| ct_justifyContent | - flex-start<br>- flex-end<br>- center<br>- space-between<br>- space-around<br>- space-evenly | flex_container_justifyContent
-| ct_alignItems | - stretch<br>- flex-start<br>- flex-end<br>- center<br>- baseline | flex_container_alignItems | 183
-| ct_flexDirection | - row (*)<br>- row-reverse<br>- column<br>- column-reverse | flex_container_flexDirection | 184
-| ct_flexWrap | - nowrap (*)<br>- wrap<br>- wrap-reverse | flex_container_flexWrap
-| ct_alignContent | - stretch (*)<br>- flex-start<br>- flex-end<br>- center<br>- space-between<br>- space-around | flex_container_alignContent
+<TABLE>
+<TR>
+<TD>
+<a href="https://ct-457.netlify.app/demo.html" target="_blank">
+<img src="images/css-container-controls.png">
+</a>
+</TD>
 
+<TD>
+<a href="https://angrytools.com/css-flex/" target="_blank">
+<img src="images/css-flex-layout.png">
+</TD>
+
+</TR>
+</TABLE>
 
 
